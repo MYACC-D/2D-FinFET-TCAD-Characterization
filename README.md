@@ -40,7 +40,7 @@ A parameterized FinFET structure is developed to investigate semiconductor devic
 - Subthreshold Swing (SS)
   
 ================================================
-2D FINFET SIMULATION RESULTS (Lg = 20 nm)
+## 2D FINFET SIMULATION RESULTS (Lg = 20 nm)
 ================================================
  I_on (uA)         : 35.732
  I_off (pA)        : 0.003
@@ -50,7 +50,7 @@ A parameterized FinFET structure is developed to investigate semiconductor devic
  DIBL (mV/V)       : 42.423
  SS_sat (mV/dec)   : 64.495
  Weff (nm)         : 68.000
-================================================
+
 
 <img width="960" height="540" alt="2D finFet" src="https://github.com/user-attachments/assets/d7c14f56-a311-4411-bc8b-8b3e6c01f660" />
 
