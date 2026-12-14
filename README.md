@@ -38,6 +38,23 @@ A parameterized FinFET structure is developed to investigate semiconductor devic
 - Threshold voltage (Vth)
 - Drain-Induced Barrier Lowering (DIBL)
 - Subthreshold Swing (SS)
+  
+================================================
+2D FINFET SIMULATION RESULTS (Lg = 20 nm)
+================================================
+ I_on (uA)         : 35.732
+ I_off (pA)        : 0.003
+ Ion/Ioff          : 1.23e+10
+ Vth_lin (V)       : 0.558
+ Vth_sat (V)       : 0.530
+ DIBL (mV/V)       : 42.423
+ SS_sat (mV/dec)   : 64.495
+ Weff (nm)         : 68.000
+================================================
+
+<img width="960" height="540" alt="2D finFet" src="https://github.com/user-attachments/assets/d7c14f56-a311-4411-bc8b-8b3e6c01f660" />
+
+<img width="960" height="540" alt="2D finFet simulation result" src="https://github.com/user-attachments/assets/7579745f-882e-4441-b741-841a0fe4d95a" />
 
 ## Repository Contents
 
