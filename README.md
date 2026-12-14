@@ -38,19 +38,25 @@ A parameterized FinFET structure is developed to investigate semiconductor devic
 - Threshold voltage (Vth)
 - Drain-Induced Barrier Lowering (DIBL)
 - Subthreshold Swing (SS)
-  
-================================================
-## 2D FINFET SIMULATION RESULTS (Lg = 20 nm)
-================================================
- I_on (uA)         : 35.732
- I_off (pA)        : 0.003
- Ion/Ioff          : 1.23e+10
- Vth_lin (V)       : 0.558
- Vth_sat (V)       : 0.530
- DIBL (mV/V)       : 42.423
- SS_sat (mV/dec)   : 64.495
- Weff (nm)         : 68.000
 
+## Simulation Results
+
+### 2D FinFET Electrical Characterization (Lg = 20 nm)
+
+The simulated device exhibits the following electrical characteristics:
+
+| Parameter | Simulated Value |
+|---|---:|
+| ON-state current (Ion) | 35.732 µA |
+| OFF-state current (Ioff) | 0.003 pA |
+| ON/OFF current ratio | 1.23 × 10¹⁰ |
+| Linear threshold voltage (Vth_lin) | 0.558 V |
+| Saturation threshold voltage (Vth_sat) | 0.530 V |
+| Drain-Induced Barrier Lowering (DIBL) | 42.423 mV/V |
+| Subthreshold Swing (SS_sat) | 64.495 mV/dec |
+| Effective Width (Weff) | 68 nm |
+
+These parameters are extracted from the simulated drain-current versus gate-voltage characteristics to evaluate the device's switching behaviour and short-channel performance.
 
 <img width="960" height="540" alt="2D finFet" src="https://github.com/user-attachments/assets/d7c14f56-a311-4411-bc8b-8b3e6c01f660" />
 
