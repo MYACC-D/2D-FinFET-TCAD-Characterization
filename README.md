@@ -19,7 +19,7 @@ A parameterized FinFET structure is developed to investigate semiconductor devic
 - **TCAD Simulator:** DEVSIM
 - **Programming:** Python
 - **Libraries:** NumPy, Matplotlib, SciPy
-- **Environment:** Jupyter Notebook / Google Colab (subject to DEVSIM compatibility)
+- **Environment:** Google Colab
 
 ## Simulation Workflow
 
@@ -45,12 +45,13 @@ A parameterized FinFET structure is developed to investigate semiconductor devic
 
 ## How to Run
 
-1. Install a compatible Python environment.
-2. Install DEVSIM, NumPy, Matplotlib and SciPy.
-3. Open the notebook using Jupyter Notebook.
-4. Execute the cells sequentially.
-
-**Note:** DEVSIM installation and execution may depend on the operating system and Python environment.
+1. Download the Jupyter Notebook (.ipynb) from this repository.
+2. Open Google Colab.
+3. Upload the notebook to Google Colab.
+4. Execute the notebook cells sequentially.
+5. Install any required dependencies if prompted by the notebook.
+   
+**Note:** DEVSIM and its dependencies must be installed in the Colab runtime before executing the simulation, if they are not already available.
 
 ## Project Focus
 
